@@ -5,7 +5,7 @@ RealMethod is a Unity package that defines a clean and consistent project archit
 It focuses on separation of responsibility and lifecycle management, allowing developers to build games that are easily extendable, maintainable, and modular.
 
 ## Get Started
-Follow these steps to start using [Your Package Name] in your project:
+Follow these steps to start using RealMethod in your project:
 
 1. **Install the Package**
    - Open Unity.
