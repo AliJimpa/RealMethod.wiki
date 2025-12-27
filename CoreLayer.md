@@ -1,4 +1,4 @@
-# Core Layer
+# Definition
 The Core is the first and most important layer of RealMethod.
 All of the fundamental architectural concepts of RealMethod are handled and defined in this section.
 ## Architecture
