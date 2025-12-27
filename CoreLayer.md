@@ -49,9 +49,9 @@ This asset is loaded into memory by the `Game` class at runtime. After the initi
 The `Game` class, during initialization, creates some other class that you can customize and use it for your game 
 >We know the `Game` class is a singleton, which means you can access it from anywhere these include.
 ### GameService
-One of Game Includes is a service that name is `GameServic` you can't remove that and the game service is class that created befor all manger initilize this class handeling load and unload scene and loadscreen handeled connection between `World` & `Game` class 
+One of Game Includes is a `Service` that name is `GameServic` you can't remove that, and the `GameService` is class that created befor all `Manager` initilize, this class handeling load and unload scene and loadscreen handeled connection between `World` & `Game` class 
 you can implement any type of load screen and loading scene with extended or modifying this class 
-in **[Edit>ProjectSetting>RealMethod]** you can set whitch GameService constructed to game if you want create custom GameService class for your game you can create class in **[Project>AddAsset(RightClick)>Scripting>RealMethod>Service>GameService]** and select your calss in RealMethod ProjectSetting.
+in **[Edit>ProjectSetting>RealMethod]** you can set whitch `GameService` constructed to game if you want create custom `GameService` class for your game you can create class in **[Project>AddAsset(RightClick)>Scripting>RealMethod>Service>GameService]** and select your calss in RealMethod ProjectSetting.
 ### GameConfig
 The `GameConfig` is a config Asset (RealMethod defines some asset type that one of which is a `Config Asset` we will explain later)
-that was created and loaded when the `Game` initialized. It is most commonly used by designer you can define some paramter that hole game use that for example, fadescreen time or any other. That designer created a `Game Config` and set it to game can test the game with some settings (difficulty, enemy type, even you can define other asset into gameconfig)
+that was created and loaded when the `Game` initialized. It is most commonly used by designer you can define some paramter that hole game use that for example, fadescreen time or any other. That designer created a `Game Config` and set it to game can test the game with some settings (difficulty, enemy type, even you can define other assets into the `GameConfig`)
